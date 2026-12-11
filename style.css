@@ -1,0 +1,28 @@
+:root{--bg:#f3f7f8;--ink:#2a1714;--portico:#a8321f;--ocra:#f0a830;--rame:#2f7f73;--su-portico:#fff6e8;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#1d1211;--ink:#f6ebe2;--rame:#6fc2b2;color-scheme:dark}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:1.1rem/1.65 Figtree,system-ui,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--ocra);outline-offset:3px}
+h1,h2{font-family:"Bricolage Grotesque",Georgia,sans-serif;line-height:1}
+header{background:var(--portico);color:var(--su-portico);padding:1.25rem 5vw 0;overflow:hidden}
+nav{display:flex;flex-wrap:wrap;gap:.5rem 1.75rem;justify-content:flex-end;font-weight:600}
+nav strong{margin-right:auto}
+.hero{display:grid;grid-template-columns:1.15fr 1fr;gap:4vw;align-items:end;max-width:1100px;margin:3rem auto 0}
+h1{font-size:clamp(4rem,12vw,9.5rem);letter-spacing:-.04em}
+.hero p{max-width:28ch;font-size:1.3rem;margin:1.25rem 0 2rem}
+.testo{padding-bottom:3rem}
+.bottone{display:inline-block;background:var(--ocra);color:#2a1714;padding:.8rem 1.6rem;border-radius:99px;font-weight:700;text-decoration:none}
+.arco{border-radius:999px 999px 0 0;overflow:hidden;border:12px solid var(--ocra);border-bottom:0;aspect-ratio:4/5;animation:sali .9s ease-out both}
+@keyframes sali{from{transform:translateY(60px);opacity:0}}
+.portico{height:56px;background:radial-gradient(ellipse 26px 44px at 50% 100%,var(--bg) 98%,transparent) 0 0/64px 100% repeat-x,var(--portico)}
+section{max-width:1100px;margin:0 auto;padding:5rem 5vw;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+h2{font-size:clamp(2.2rem,5vw,3.6rem);color:var(--rame);margin-bottom:1rem}
+section p{max-width:44ch}
+figure{aspect-ratio:1;border-radius:999px 999px 12px 12px;overflow:hidden}
+#san-luca figure{border-radius:50%}
+footer{background:var(--rame);color:var(--bg);text-align:center;padding:2.5rem 5vw}
+@media (max-width:700px){.hero,section{grid-template-columns:1fr}section{padding-block:3rem;gap:2rem}.testo{padding-bottom:0}}
+@media (prefers-reduced-motion:reduce){.arco{animation:none}html{scroll-behavior:auto}}
